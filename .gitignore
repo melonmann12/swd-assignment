@@ -1,0 +1,60 @@
+# ============================================================
+# Java / Maven
+# ============================================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.log
+
+# Maven wrapper jar (downloaded on first use)
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
+# ============================================================
+# IDE – IntelliJ IDEA
+# ============================================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IDE – VS Code
+.vscode/
+
+# IDE – Eclipse
+.project
+.classpath
+.settings/
+
+# ============================================================
+# Secrets and local environment files
+# Keep .env.example files so the team knows which variables to set.
+# ============================================================
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secret.properties
+*.secret
+*.secrets
+
+# ============================================================
+# Frontend
+# ============================================================
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# ============================================================
+# OS files
+# ============================================================
+.DS_Store
+Thumbs.db
